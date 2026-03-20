@@ -19,4 +19,8 @@ Enter your first name: john
 Enter the last name: doe
 Hello,john  doe! Welcome to Python program.
 ## Author
+<<<<<<< HEAD
 Shaun Patrick J
+=======
+Shaun Patrick J
+>>>>>>> 53c43f6 (Added even-odd program and README)
